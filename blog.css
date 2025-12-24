@@ -1,0 +1,40 @@
+.upper{
+    margin: 0;
+       display: flex;
+      margin-bottom: 20px;
+    }
+    #title{
+        margin-bottom: 20px;
+        margin-left: 40%; 
+        align-self: flex-start;
+        text-decoration: underline;
+    }    
+
+    .container{
+        height: 100vh;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(3,1fr);
+        grid-gap: 20px;
+
+    }
+
+    .box{
+      border-radius: 2%;
+        border: 1px solid rgb(86, 76, 76);
+        background-color: white;
+        box-shadow: 2px 2px 3px ;
+        padding-left: 15px;
+    }
+
+
+    
+    .wd{
+     color: blue;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    .ds{
+        color: green;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }

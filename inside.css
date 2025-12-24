@@ -1,0 +1,47 @@
+.upper{
+margin: 0;
+   display: flex;
+   border-bottom: 1px solid black;
+}
+#title{
+    margin-bottom: 20px;
+    margin-left: 40%; 
+    align-self: flex-start;
+    text-decoration: underline;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    gap: 70px;
+    border-bottom: 2px solid black;
+    justify-content: space-evenly;
+}
+
+
+
+
+
+.bdr{
+    border: 1px solid brown;
+}
+
+.about{
+    background-color: rgb(165, 186, 194);
+    width: 60%;
+}
+
+.footer{
+    margin-top: 10px;
+    display: flex;
+
+}
+button{
+    background-color: white;
+    color: blue;
+    border-radius: 30%;
+}
+
+button:hover{
+    background-color: green;
+}
